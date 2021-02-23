@@ -1,5 +1,11 @@
-## Client-Side flow chart[STATIC]
-![KakaoTalk_Photo_2021-02-15-10-50-17](https://user-images.githubusercontent.com/68832639/107897381-3cb42980-6f7c-11eb-8666-6f57a520ee20.png)
+## Client-Side Up - Navigator Flow Chart[STATIC]
+![Logo](https://user-images.githubusercontent.com/68832639/108805685-5dffc000-75e3-11eb-864f-743227211349.png)
+
+## Client-Side Right - Navigator Flow Chart[STATIC]
+![Right](https://user-images.githubusercontent.com/68832639/108805726-60fab080-75e3-11eb-8680-c2e42e5cabe6.png)
+
+## Client-Side Left - Navigator Flow Chart[STATIC]
+![Left](https://user-images.githubusercontent.com/68832639/108805582-57714880-75e3-11eb-8c6b-4dcb41c1355d.png)
 
 ## Server-Side flow chart[STATIC]
 ![KakaoTalk_Photo_2021-02-04-01-39-27](https://user-images.githubusercontent.com/68832639/106779917-cd405f00-668a-11eb-9cc9-c0d826ca657b.png)
