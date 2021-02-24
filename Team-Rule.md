@@ -44,11 +44,11 @@
    * ClientSide
 
 ## node & npm 버전 통일 - 
-   * Node v12.18.3
+   * Node v14.15.5
    * NPM 6.14.11
 
 ## lint - 
    * recommended
 
 # Node version:
-v12.18.3
+v14.15.5
