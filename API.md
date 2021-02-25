@@ -1,2 +1,1 @@
-![API1](https://user-images.githubusercontent.com/68832639/109089207-34b27180-7754-11eb-97c5-c8ff5e5ae809.png)
-![API2](https://user-images.githubusercontent.com/68832639/109089218-39772580-7754-11eb-8fd9-0a32361f50a8.png)
+![API](https://user-images.githubusercontent.com/68832639/109095525-3fbecf00-775f-11eb-8bb8-da357811aa2f.png)
