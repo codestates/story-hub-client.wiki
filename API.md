@@ -1,1 +1,1 @@
-![API](https://user-images.githubusercontent.com/68832639/109095525-3fbecf00-775f-11eb-8bb8-da357811aa2f.png)
+<img width="1009" alt="API 최종" src="https://user-images.githubusercontent.com/68832639/109096347-ba3c1e80-7760-11eb-82b7-ce6632d93e72.png">
