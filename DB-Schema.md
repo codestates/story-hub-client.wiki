@@ -1,1 +1,1 @@
-(작성예정 - 이후 작성시 삭제바람)
+<img width="1274" alt="스키마" src="https://user-images.githubusercontent.com/68832639/109084174-9e2d8280-774a-11eb-9513-2e2c5b2b8886.png">
